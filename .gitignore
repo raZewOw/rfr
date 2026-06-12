@@ -38,3 +38,6 @@ out/
 
 ### VS Code ###
 .vscode/
+
+### Allure results
+rfr-e2e/allure-results
